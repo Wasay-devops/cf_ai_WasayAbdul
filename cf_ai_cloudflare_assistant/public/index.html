@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CF AI Cloudflare Assistant</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <h1>🤖 CF AI Assistant</h1>
+                <p>Powered by Cloudflare Workers AI</p>
+            </div>
+        </header>
+        
+        <main class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message assistant-message">
+                    <div class="message-content">
+                        <strong>CF AI Assistant:</strong> Hello! I'm your Cloudflare AI Assistant. I can help you with:
+                        <ul>
+                            <li>Cloudflare services and APIs</li>
+                            <li>Web performance optimization</li>
+                            <li>Security best practices</li>
+                            <li>Edge computing concepts</li>
+                        </ul>
+                        What would you like to know?
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <div class="input-group">
+                    <input type="text" id="messageInput" placeholder="Ask me about Cloudflare services..." autocomplete="off">
+                    <button id="sendButton" type="button">Send</button>
+                </div>
+                <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                    <span>CF AI is thinking...</span>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>Built with ❤️ for Cloudflare's Software Engineering Internship Program</p>
+        </footer>
+    </div>
+    
+    <script src="/script.js"></script>
+</body>
+</html>

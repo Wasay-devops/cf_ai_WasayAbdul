@@ -1,0 +1,48 @@
+{
+  "name": "cf-ai-cloudflare-assistant",
+  "version": "1.0.0",
+  "description": "An intelligent AI agent built on Cloudflare's platform for the Software Engineering Internship Program",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:production": "wrangler deploy --env production",
+    "build": "echo 'No build step required for Workers'",
+    "build:pages": "echo 'Static assets served directly'",
+    "test": "echo 'Tests would go here'",
+    "lint": "eslint src/ public/",
+    "format": "prettier --write src/ public/",
+    "start": "wrangler dev"
+  },
+  "keywords": [
+    "cloudflare",
+    "ai",
+    "assistant",
+    "workers",
+    "durable-objects",
+    "llama",
+    "internship"
+  ],
+  "author": "CF AI Assistant Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240117.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "wrangler": "^3.78.12"
+  },
+  "dependencies": {
+    "@cloudflare/ai": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/cf-ai-cloudflare-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/cf-ai-cloudflare-assistant/issues"
+  },
+  "homepage": "https://github.com/your-username/cf-ai-cloudflare-assistant#readme"
+}
